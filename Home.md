@@ -119,7 +119,7 @@ Part 1.2 emphasizes on how to get started with Passport.js specifically with Pas
     * You may also want to read http://passportjs.org/docs/logout to create a route for logging a user out.
     * Create routes with following spec:
         * "/auth/twitter" - GET Request
-        * "/auth/twitter/callback" - GET Request
+        * "/auth/twitter/callback" - GET Request (success redirect: "/chat" and failure redirect: "/")
         * "/logout" - GET Request
 
 6. Create UserSchema in ``models.js``
