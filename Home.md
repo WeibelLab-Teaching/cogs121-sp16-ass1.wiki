@@ -252,7 +252,7 @@ Now that you have gained technical skills essential for social media, it is your
     ```
 
 ## Rubric
-This assignment is out of 20 points and will be graded on Part 2. It will be graded heavily on how you apply design skills taught in COGS 121 using given technologies. Certain points may be awarded for excellent execution of the project (e.g. 2nd criteria will be awarded for application(s) that are truly creative/innovative and improves the communication).
+This assignment is **out of 20 points** and will be graded on Part 2. It will be graded heavily on how you apply design skills taught in COGS 121 using given technologies. Certain points may be awarded for excellent execution of the project (e.g. 2nd criteria will be awarded for application(s) that are truly creative/innovative and improves the communication).
 
 For usability heuristics criteria, following each heuristic is worth 2 points. However, there will be 1 point deduction for each heuristic that is violated; no more than 1 point deduction per heuristic.
 
