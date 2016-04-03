@@ -237,6 +237,7 @@ Now that you have gained technical skills essential for social media, it is your
     * Refer to course reading materials and lecture slides
     * Also: https://www.nngroup.com/articles/ten-usability-heuristics/
     * This means, you should also implement codes for HTML, CSS, and Javascript as well.
+    * Any violation of a heuristic may result deduction of your grade.
 
 5. Document contribution of each group member
     * On your README, please provide brief documentation to show that each group member has contributed fair share of work for Assignment 1, Part 2.
@@ -251,7 +252,24 @@ Now that you have gained technical skills essential for social media, it is your
     ```
 
 ## Rubric
-TBA
+This assignment is out of 20 points and will be graded on Part 2. It will be graded heavily on how you apply design skills taught in COGS 121 using given technologies. Certain points may be awarded for excellent execution of the project (e.g. 2nd criteria will be awarded for application(s) that are truly creative/innovative and improves the communication).
+
+For usability heuristics criteria, following each heuristic is worth 2 points. However, there will be 1 point deduction for each heuristic that is violated; no more than 1 point deduction per heuristic.
+
+It is expected that each group member contributes to Part 2 fairly. The distribution of work should determined by group consensus and responsibility should be given that member's expertise (either technical or design).
+
+It is required that this application utilizes Passport.js and Socket.io to demonstrate proficiencies in these technologies. This will help us understand if you understood Part 1 of this assignment.
+
+And YAY! Free points for turning-in Assignment 0 in time.
+
+| Criteria                                                                                       | Points |
+|------------------------------------------------------------------------------------------------|--------|
+| The application follows good usability heuristics with minimal to no violations                | 10     |
+| The application is creative/innovative and improves the quality of communication between users | 2      |
+| The README proves that all group members contributed fairly to this project                    | 2      |
+| The application effectively utilizes Passport.js to handle user authentication                 | 2      |
+| The application effectively utilizes Socket.io to handle live communication                    | 2      |
+| **INDIVIDUAL**: Turned-in Assignment 0 in time                                                     | 2      |
 
 ## Submission Guidelines:
 TBA
