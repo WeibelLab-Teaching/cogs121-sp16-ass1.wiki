@@ -227,8 +227,8 @@ Now that you have gained technical skills essential for social media, it is your
     * Again, you are _not_ required to create a mechanism for private communication (either 1-to-1 or group).
     * However, if you feel comfortable and feel that private communication is necessary, you may choose to do so.
 
-3. Required technologies: Passport.js and Socket.io
-    * You may use other technologies in addition to Passport.js and Socket.io to facilitate development process
+3. Required technologies: Node.js, MongoDB, Passport.js, and Socket.io
+    * You may use other technologies in addition to technologies listed above to facilitate development process
     * You may use local login authentication and/or OAuth 2.0 services such as Twitter, Facebook, Instagram, etc.
     * It is your responsibility to handle any technical constraints that are not mentioned in Part 1.
         * So choose an approach that is most comfortable and beneficial for you.
@@ -246,6 +246,7 @@ Now that you have gained technical skills essential for social media, it is your
     * Create your own GitHub repository and Heroku application
     * After deploying your application to Heroku, following commands may be needed for OAuth to work successfully. Here's an example for Twitter OAuth:
     ```
+    heroku addons:add mongolab
     heroku config:set TWITTER_CONSUMER_KEY=<your consumer key without quotes>
     heroku config:set TWITTER_CONSUMER_SECRET=<your consumer secret without quotes>
     heroku config:set SESSION_SECRET=4fa238c5d0d632881b6786f3b2d944950169948f
@@ -269,7 +270,7 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | The README proves that all group members contributed fairly to this project                    | 2      |
 | The application effectively utilizes Passport.js to handle user authentication                 | 2      |
 | The application effectively utilizes Socket.io to handle live communication                    | 2      |
-| **INDIVIDUAL**: Turned-in Assignment 0 in time                                                     | 2      |
+| **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
 
 ## Submission Guidelines:
 TBA
