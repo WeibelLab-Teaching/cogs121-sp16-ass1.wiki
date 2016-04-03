@@ -23,13 +23,14 @@ What is an OAuth 2.0? What is a web socket? Why do we need them? Before you jump
 For this assignment, we will be using OAuth 2.0 as a way to manage personalized profiles of a user and web socket as live communication between users. Both are essential for most social media application nowadays.
 
 ## The Assignment (Part 1.1) - Preparation
-Part 1 of Assignment 1 will be an exercise to help you create a simple social media application with specific tasks. In Part 2 (as it will be mentioned above), you will be creating your own social media application using the skills you acquired in Part 1. Again, Part 1 will not be graded (explicitly), but is crucial components to do Part 2. The expected result for Part 1 should look and work similarly to http://feeder121.herokuapp.com/.
+Part 1 of Assignment 1 will be an exercise to help you create a simple social media application with specific tasks. In Part 2 (as it will be mentioned above), you will be creating your own social media application using the skills you acquired in Part 1. Again, Part 1 will not be graded (explicitly), but is crucial components to do Part 2. The expected result for Part 1 should work similarly to http://feeder121.herokuapp.com/.
 
 Part 1.1 consists of preparation steps before dealing with main meat of this assignment. It is important that you understand how following files work before starting Assignment 1: ``server.js``, ``views/layouts/layout.html``, ``views/index.html``, ``views/chat.html``, and ``public/js/chatbox.js``. You may use Piazza, and other online resources to solve your problem(s).
 
 1. Install following Node.js dependencies: connect-mongo (1.1.0), cookie-parser (1.4.1), dotenv (2.0.0), express-session (1.13.0), method-override (2.3.5), passport (0.3.2), passport-twitter (1.0.4), socket.io (1.4.5)
     * You may refer to Assignment 0 to install these dependencies
     * Also install dependencies from Assignment 0
+    * Don't forget to create the directories needed for the database
 
 2. Create your application on Twitter (https://apps.twitter.com/)
     * Website: http://127.0.0.1:3000
@@ -37,8 +38,8 @@ Part 1.1 consists of preparation steps before dealing with main meat of this ass
 
 3. Store Consumer Key (API Key) and Consumer Secret (API Secret) to ``.env`` file
     * Create a file called ``.env`` at the root directory of your project.
-    * Copy and paste Consumer Key and Consumer Secret given to you by Twitter (from step 2).
-    * These information are sensitive and **SHOULD NOT BE SHARED WITH ANYONE ELSE!**
+    * Copy and paste the Consumer Key and Consumer Secret given to you by Twitter (from step 2).
+    * This information is sensitive and **SHOULD NOT BE SHARED WITH ANYONE ELSE!**
     * Your ``.env`` file should look similar to following:
     ```
     TWITTER_CONSUMER_KEY=<your consumer key here in quotes>
@@ -54,7 +55,7 @@ Part 1.1 consists of preparation steps before dealing with main meat of this ass
     ```
 
 ## The Assignment (Part 1.2) - Passport.js
-Part 1.2 emphasizes on how to get started with Passport.js specifically with Passport-Twitter. These tools will help you manage user authentication and Twitter OAuth for Node.js. Keep in mind that Passport.js provides authentication methods beyond Twitter (such as creating secure local login feature or other social media OAuth). To simplify the complexity for this part, we will only use Twitter component of Twitter. You may use other authentication methods for Part 2. You may use http://passportjs.org/docs/, Piazza, and other online resources to solve your problem(s).
+Part 1.2 focuses on how to get started with Passport.js, specifically with Passport-Twitter. These tools will help you manage user authentication and Twitter OAuth for Node.js. Keep in mind that Passport.js provides authentication methods beyond Twitter (such as creating secure local login feature or other social media OAuth). To simplify the complexity for this part, we will only use Twitter component of Twitter. You may use other authentication methods for Part 2. You may use http://passportjs.org/docs/, Piazza, and other online resources to solve your problem(s).
 
 1. Set your Passport middleware in ``server.js``
     * The middleware code for Passport is shown below. Copy and paste them to appropriate place.
@@ -62,7 +63,7 @@ Part 1.2 emphasizes on how to get started with Passport.js specifically with Pas
     app.use(passport.initialize());
     app.use(passport.session());
     ```
-    * What is middleware? 
+    * What is middleware?
         * Most of the middleware codes for this assignment are handled in given boilerplate.
         * Understanding middleware is beyond the purpose of this course, so do not worry if you do not fully understand.
         * To learn more about Express's middleware: http://expressjs.com/en/guide/using-middleware.html
@@ -78,7 +79,7 @@ Part 1.2 emphasizes on how to get started with Passport.js specifically with Pas
         done(null, user);
     });
     ```
-    * To understand what Passport serialization do, read: http://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize
+    * To understand what Passport serialization does, read: http://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize
 
 3. Use Twitter strategy in ``server.js``
     * Read and understand: http://passportjs.org/docs/twitter
@@ -111,7 +112,7 @@ Part 1.2 emphasizes on how to get started with Passport.js specifically with Pas
                 return done(null, profile);
             });
         }
-    }
+      });
     ```
 
 5. Create routes for authentication
@@ -136,8 +137,8 @@ Part 1.2 emphasizes on how to get started with Passport.js specifically with Pas
     * Refer to Assignment 0 for creating a schema(s) in ``models.js``
 
 7. Before you move on, make sure you don't encounter any errors when executing.
-    * Again, this is bound to happen since given code are intentionally broken.
-    * If you see any error, it is your responsibility to fix them.
+    * Again, this is bound to happen since given code is intentionally broken.
+    * If you see any errors, it is your responsibility to fix them.
 
 ## The Assignment (Part 1.3) - Socket.io
 Part 1.3 emphasizes on how to get started with Socket.io. This tool will help you handle live message delivery for more efficient communication mechanism(s) between users. Dealing with web sockets can be complication; hence, we will focus more heavily on application that is similar to a chat system. For Part 1, we will focus on public communication (so everyone can see what you say) to simplify complexity. You may implement private communication component (optional) for Part 2. You may also attempt to do cookie handling with socket.io (along with Passport.js) for Part 2 if you feel comfortable. You may use http://socket.io/docs/, Piazza, and other online resources to solve your problem(s).
@@ -165,25 +166,23 @@ Part 1.3 emphasizes on how to get started with Socket.io. This tool will help yo
 5. Create a socket called "newsfeed" on both ``public/js/chatbox.js`` and ``server.js``
     * Add the following code to ``public/js/chatbox.js``:
     ```
-    ...
-    var triggered = false;
-    ...
     socket.on("newsfeed", function(data) {
-        var template;
-        // grab and parse data and assign it to template variable.
+        var parsedData;
+        // grab and parse data and assign it to the parsedData variable.
+
         // other possible solution(s) here.
-        if (triggered) {
-            $('#messages').prepend($('<hr>'));
+        $('#messages').prepend($('<li>').html(messageTemplate(parsedData)));
+
+        function messageTemplate(parsedData) {
+          // generate HTML text based on some data to be prepended into the list
         }
-        $('#messages').prepend($('<li>').html(MessageTemplate(template)));
-        triggered = true;
     });
     ```
     * For ``server.js``, you may create socket for "newsfeed" with following skeleton code:
     ```
     socket.on("newsfeed", function(msg) {
         ...
-        // your solution
+        // your solution to fill in, see step 7 for details
         ...
         io.emit("newsfeed", ...);
         ...
@@ -212,11 +211,12 @@ Part 1.3 emphasizes on how to get started with Socket.io. This tool will help yo
         * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse
 
 8. Before you move on, make sure you don't encounter any errors when executing.
-    * Again, this is bound to happen since given code are intentionally broken.
-    * If you see any error, it is your responsibility to fix them.
+    * Again, this is bound to happen since given code is intentionally broken.
+    * If you see any errors, it is your responsibility to fix them.
+    * Tip: Check through all the files to see if there are any more "TODO" comments
 
 ## The Assignment (Part 2) - Create your own social media app
-Now that you have gained technical skills essential for social media, it is your turn to make your own! In Part 2, you will pick a theme/user audience for your social media. Then create a small-scale social media application that will improve social interaction for that user audience. Unless specified, there are no restrictions for creating your application. Keep in mind, this is a group assignment; everyone should collaborate and contribute to create a well-designed application.
+Now that you have gained technical skills essential for social media, it is your turn to make your own! In Part 2, you will pick a theme/user audience for your social media. Then, create a small-scale social media application that will improve social interaction for that user audience. Unless specified, there are no restrictions for creating your application. Keep in mind, this is a group assignment; everyone should collaborate and contribute to create a well-designed application.
 
 1. Pick a theme and/or a group of user audiences
     * Here are examples of a theme (your theme are not limited to these examples):
@@ -255,7 +255,7 @@ Now that you have gained technical skills essential for social media, it is your
 ## Rubric
 This assignment is **out of 20 points** and will be graded on Part 2. It will be graded heavily on how you apply design skills taught in COGS 121 using given technologies. Certain points may be awarded for excellent execution of the project (e.g. 2nd criteria will be awarded for application(s) that are truly creative/innovative and improves the communication).
 
-For usability heuristics criteria, following each heuristic is worth 1 point. However, there will be 1 point deduction for each heuristic that is violated; no more than 0.5-point deduction per heuristic.
+For usability heuristics criteria, following each heuristic is worth 2 points. However, there will be 1 point deduction for each heuristic that is violated; no more than 1 point deduction per heuristic.
 
 It is expected that each group member contributes to Part 2 fairly. The distribution of work should determined by group consensus and responsibility should be given that member's expertise (either technical or design).
 
