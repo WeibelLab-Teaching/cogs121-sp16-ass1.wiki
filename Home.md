@@ -261,7 +261,7 @@ It is expected that each group member contributes to Part 2 fairly. The distribu
 
 It is required that your application utilizes Passport.js, this will help us understand if you understood Part 1 of this assignment.
 
-It is not required but highly recommended that your application utilizes Socket.io. As such, it will count as 1 point extra credit. 
+It is not required but highly recommended that your application utilizes Socket.io. As such, it will count as 1 point extra credit.
 
 And YAY! Free points for turning-in Assignment 0 in time.
 
@@ -276,4 +276,4 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | The application effectively utilizes Socket.io to handle live communication | 1 (extra credit) |
 
 ## Submission Guidelines:
-TBA
+Please submit your assignment via this <a href="http://goo.gl/forms/OAjbF8fFD5" target="_blank">Google Form<a/>
