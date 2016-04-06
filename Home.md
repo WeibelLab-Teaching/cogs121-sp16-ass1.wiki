@@ -268,7 +268,7 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | Criteria                                                                                       | Points |
 |------------------------------------------------------------------------------------------------|--------|
 | The application follows good usability heuristics with minimal to no violations                | 10     |
-| The application is creative/innovative and improves the quality of communication between users | 2      |
+| The idea behind this application is creative/innovative                                        | 2      |
 | The application has a clear theme and target audience                                          | 2      |
 | The README proves that all group members contributed fairly to this project                    | 2      |
 | **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
