@@ -18,12 +18,12 @@ The purpose of this assignment is to get familiar with basics of OAuth 2.0 using
 ## Before Starting
 What is an OAuth 2.0? What is a web socket? Why do we need them? Before you jump into coding portion of this assignment, it is important to understand the high-level concepts of these technical terms. We have provided some resources as an introduction to both OAuth 2.0 and web socket.
 * OAuth 2.0: <a href="https://www.youtube.com/watch?v=tFYrq3d54Dc" target="_blank">video</a>
-* Web Socket: <a href="https://www.youtube.com/watch?v=0zDuMjcH5y4" target="_blank">https://www.youtube.com/watch?v=0zDuMjcH5y4</a> and <a href="https://www.youtube.com/watch?v=ciIUpb2qncg" target="_blank" class="_">https://www.youtube.com/watch?v=ciIUpb2qncg</a>
+* Web Socket: <a href="https://www.youtube.com/watch?v=0zDuMjcH5y4" target="_blank">video</a> and <a href="https://www.youtube.com/watch?v=ciIUpb2qncg" target="_blank" class="_">video</a>
 
 For this assignment, we will be using OAuth 2.0 as a way to manage personalized profiles of a user and web socket as live communication between users. Both are essential for most social media application nowadays.
 
 ## The Assignment (Part 1.1) - Preparation
-Part 1 of Assignment 1 will be an exercise to help you create a simple social media application with specific tasks. In Part 2 (as it will be mentioned above), you will be creating your own social media application using the skills you acquired in Part 1. Again, Part 1 will not be graded (explicitly), but is crucial components to do Part 2. The expected result for Part 1 should work similarly to <a href="http://feeder121.herokuapp.com/" target="_blank" class="_">http://feeder121.herokuapp.com/</a>.
+Part 1 of Assignment 1 will be an exercise to help you create a simple social media application with specific tasks. In Part 2 (as it will be mentioned above), you will be creating your own social media application using the skills you acquired in Part 1. Again, Part 1 will not be graded (explicitly), but is crucial components to do Part 2. The expected result for Part 1 should work similarly to <a href="http://feeder121.herokuapp.com/" target="_blank" class="_">this example app</a>.
 
 Part 1.1 consists of preparation steps before dealing with main meat of this assignment. It is important that you understand how following files work before starting Assignment 1: ``server.js``, ``views/layouts/layout.html``, ``views/index.html``, ``views/chat.html``, and ``public/js/chatbox.js``. You may use Piazza, and other online resources to solve your problem(s).
 
@@ -32,7 +32,7 @@ Part 1.1 consists of preparation steps before dealing with main meat of this ass
     * Also install dependencies from Assignment 0
     * Don't forget to create the directories needed for the database
 
-2. Create your application on Twitter (https://apps.twitter.com/)
+2. Create your application on Twitter (<a href="https://apps.twitter.com/" target="_blank" class="_">Twitter Apps Site<a/>)
     * Website: http://127.0.0.1:3000
     * Callback URL: http://127.0.0.1:3000/auth/twitter/callback
 
@@ -47,7 +47,7 @@ Part 1.1 consists of preparation steps before dealing with main meat of this ass
     SESSION_SECRET="4fa238c5d0d632881b6786f3b2d944950169948f"
     ```
     * Make sure ``dotenv`` is loaded in ``server.js``
-    * Resource: <a href="https://www.npmjs.com/package/dotenv" target="_blank" class="_">https://www.npmjs.com/package/dotenv</a>
+    * Resource: <a href="https://www.npmjs.com/package/dotenv" target="_blank" class="_">npm dotenv site</a>
 
 4. Uncomment following code:
     ```
@@ -55,7 +55,7 @@ Part 1.1 consists of preparation steps before dealing with main meat of this ass
     ```
 
 ## The Assignment (Part 1.2) - Passport.js
-Part 1.2 focuses on how to get started with Passport.js, specifically with Passport-Twitter. These tools will help you manage user authentication and Twitter OAuth for Node.js. Keep in mind that Passport.js provides authentication methods beyond Twitter (such as creating secure local login feature or other social media OAuth). To simplify the complexity for this part, we will only use Twitter component of Twitter. You may use other authentication methods for Part 2. You may use <a href="http://passportjs.org/docs/" target="_blank" class="_">http://passportjs.org/docs/<a/>, Piazza, and other online resources to solve your problem(s).
+Part 1.2 focuses on how to get started with Passport.js, specifically with Passport-Twitter. These tools will help you manage user authentication and Twitter OAuth for Node.js. Keep in mind that Passport.js provides authentication methods beyond Twitter (such as creating secure local login feature or other social media OAuth). To simplify the complexity for this part, we will only use Twitter component of Twitter. You may use other authentication methods for Part 2. You may use <a href="http://passportjs.org/docs/" target="_blank" class="_">passportjs docs<a/>, Piazza, and other online resources to solve your problem(s).
 
 1. Set your Passport middleware in ``server.js``
     * The middleware code for Passport is shown below. Copy and paste them to appropriate place.
@@ -66,7 +66,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
     * What is middleware?
         * Most of the middleware codes for this assignment are handled in given boilerplate.
         * Understanding middleware is beyond the purpose of this course, so do not worry if you do not fully understand.
-        * To learn more about Express's middleware: <a href="http://expressjs.com/en/guide/using-middleware.html" target="_blank" class="_">http://expressjs.com/en/guide/using-middleware.html</a>
+        * To learn more about Express's middleware: <a href="http://expressjs.com/en/guide/using-middleware.html" target="_blank" class="_">read this guide on using express middleware</a>
     * Try to put Passport middleware code to elsewhere. What happens? (most likely an error or unexpected behavior)
 
 2. Set your Passport serialization in ``server.js``
@@ -79,10 +79,10 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
         done(null, user);
     });
     ```
-    * To understand what Passport serialization does, read: <a href="http://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize" target="_blank">http://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize<a/>
+    * To understand what Passport serialization does, read: <a href="http://stackoverflow.com/questions/27637609/understanding-passport-serialize-deserialize" target="_blank">this stackoverflow question<a/>
 
 3. Use Twitter strategy in ``server.js``
-    * Read and understand: <a href="http://passportjs.org/docs/twitter" target="_blank" class="_">http://passportjs.org/docs/twitter</a>
+    * Read and understand: <a href="http://passportjs.org/docs/twitter" target="_blank" class="_">passportjs twitter docs</a>
     * The skeleton code for using Twitter strategy is:
     ```
     passport.use(new strategy.Twitter({
@@ -97,7 +97,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
 4. Write a code to check if user already exists within your application.
     * The documentation for Passport-Twitter may use ``findOrCreate()`` function from models (mongoose/MongoDB) to check if user exists or not (if not, then create the user).
     * For this assignment, we will be using ``findOne()`` function instead.
-    * Resource: <a href="http://stackoverflow.com/questions/7033331/how-to-use-mongoose-findone" target="_blank" class="_">http://stackoverflow.com/questions/7033331/how-to-use-mongoose-findone</a>
+    * Resource: <a href="http://stackoverflow.com/questions/7033331/how-to-use-mongoose-findone" target="_blank" class="_">stackoverflow</a>
     * The skeleton code for this step is:
     ```
     models.User.findOne({ "twitterID": profile.id }, function(err, user) {
@@ -116,8 +116,8 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
     ```
 
 5. Create routes for authentication
-    * Again, refer to <a href="http://passportjs.org/docs/twitter" target="_blank">http://passportjs.org/docs/twitter</a> to understand how routing for Twitter authentication works.
-    * You may also want to read <a href="http://passportjs.org/docs/logout" target="_blank" class="_">http://passportjs.org/docs/logout</a> to create a route for logging a user out.
+    * Again, refer to <a href="http://passportjs.org/docs/twitter" target="_blank">passportjs twitter docs</a> to understand how routing for Twitter authentication works.
+    * You may also want to read <a href="http://passportjs.org/docs/logout" target="_blank" class="_">passportjs logout docs</a> to create a route for logging a user out.
     * Create routes with following spec:
         * "/auth/twitter" - GET Request
         * "/auth/twitter/callback" - GET Request (success redirect: "/chat" and failure redirect: "/")
@@ -141,9 +141,9 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
     * If you see any errors, it is your responsibility to fix them.
 
 ## The Assignment (Part 1.3) - Socket.io
-Part 1.3 emphasizes on how to get started with Socket.io. This tool will help you handle live message delivery for more efficient communication mechanism(s) between users. Dealing with web sockets can be complication; hence, we will focus more heavily on application that is similar to a chat system. For Part 1, we will focus on public communication (so everyone can see what you say) to simplify complexity. You may implement private communication component (optional) for Part 2. You may also attempt to do cookie handling with socket.io (along with Passport.js) for Part 2 if you feel comfortable. You may use <a href="http://socket.io/docs/" target="_blank">http://socket.io/docs/</a>, Piazza, and other online resources to solve your problem(s).
+Part 1.3 emphasizes on how to get started with Socket.io. This tool will help you handle live message delivery for more efficient communication mechanism(s) between users. Dealing with web sockets can be complication; hence, we will focus more heavily on application that is similar to a chat system. For Part 1, we will focus on public communication (so everyone can see what you say) to simplify complexity. You may implement private communication component (optional) for Part 2. You may also attempt to do cookie handling with socket.io (along with Passport.js) for Part 2 if you feel comfortable. You may use <a href="http://socket.io/docs/" target="_blank">socket.io docs</a>, Piazza, and other online resources to solve your problem(s).
 
-1. Read and understand: <a href="http://socket.io/get-started/chat/" target="_blank" class="_">http://socket.io/get-started/chat/</a>.
+1. Read and understand: <a href="http://socket.io/get-started/chat/" target="_blank" class="_">socket.io chat docs</a>.
     * We recommend that you also try this tutorial out (preferably on separate project).
     * If you do not understand how this tutorial works, please ask before moving on.
 
@@ -205,10 +205,10 @@ Part 1.3 emphasizes on how to get started with Socket.io. This tool will help yo
     * The middleware code given in boilerplate allows you to use ``socket.request.session.passport.user`` to access Passport's user information.
         * This will grab currently authenticated user in a given "session"
         * If there are no authenticated user in that session, then this may throw an error.
-        * You may use try-catch technique to handle this error: <a href="http://www.w3schools.com/js/js_errors.asp" target="_blank">http://www.w3schools.com/js/js_errors.asp<a/>.
+        * You may use try-catch technique to handle this error: <a href="http://www.w3schools.com/js/js_errors.asp" target="_blank">w3schools try catch resource<a/>.
     * You may also find ``JSON.stringify(...)`` and/or ``JSON.parse(...)`` helpful.
-        * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify" target="_blank">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify</a>
-        * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse" target="_blank" class="_">https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse</a>
+        * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify" target="_blank">JSON stringify docs</a>
+        * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse" target="_blank" class="_">JSON parse docs</a>
 
 8. Before you move on, make sure you don't encounter any errors when executing.
     * Again, this is bound to happen since given code is intentionally broken.
@@ -235,7 +235,7 @@ Now that you have gained technical skills essential for social media, it is your
 
 4. Apply Nielsen's Heuristics
     * Refer to course reading materials and lecture slides
-    * Also: <a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" class="_">https://www.nngroup.com/articles/ten-usability-heuristics/<a/>
+    * Also: <a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" class="_">10 usability heuristics reference<a/>
     * This means, you should also implement codes for HTML, CSS, and Javascript as well.
     * Any violation of a heuristic may result deduction of your grade.
 
