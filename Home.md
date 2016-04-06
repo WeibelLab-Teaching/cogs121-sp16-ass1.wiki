@@ -268,12 +268,14 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | Criteria                                                                                       | Points |
 |------------------------------------------------------------------------------------------------|--------|
 | The application follows good usability heuristics with minimal to no violations                | 10     |
-| The idea behind this application is creative/innovative                                        | 2      |
-| The application has a clear theme and target audience                                          | 2      |
+| The application is creative/innovative and improves the quality of communication between users | 2      |
 | The README proves that all group members contributed fairly to this project                    | 2      |
-| **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
 | The application effectively utilizes Passport.js to handle user authentication                 | 2      |
-| The application effectively utilizes Socket.io to handle live communication                    | 1 (Bonus) |
+| The application has a clear theme and target audience                   | 2      |
+| **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
+| The application effectively utilizes Socket.io to handle live communication | 1 (extra credit) |
 
 ## Submission Guidelines:
+The code/application that you are submitting is what you create in part 2 only, as that is the only portion that is graded. You will need to understand part 1 to be able to complete part 2, but you do not need to submit part 1. 
+
 Please submit your assignment via this <a href="http://goo.gl/forms/OAjbF8fFD5" target="_blank">Google Form<a/>
