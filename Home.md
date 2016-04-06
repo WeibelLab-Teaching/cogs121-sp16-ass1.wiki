@@ -17,7 +17,7 @@ The purpose of this assignment is to get familiar with basics of OAuth 2.0 using
 
 ## Before Starting
 What is an OAuth 2.0? What is a web socket? Why do we need them? Before you jump into coding portion of this assignment, it is important to understand the high-level concepts of these technical terms. We have provided some resources as an introduction to both OAuth 2.0 and web socket.
-* OAuth 2.0: <a href="https://www.youtube.com/watch?v=tFYrq3d54Dc" target="_blank">https://www.youtube.com/watch?v=tFYrq3d54Dc</a>
+* OAuth 2.0: <a href="https://www.youtube.com/watch?v=tFYrq3d54Dc" target="_blank">video</a>
 * Web Socket: <a href="https://www.youtube.com/watch?v=0zDuMjcH5y4" target="_blank">https://www.youtube.com/watch?v=0zDuMjcH5y4</a> and <a href="https://www.youtube.com/watch?v=ciIUpb2qncg" target="_blank" class="_">https://www.youtube.com/watch?v=ciIUpb2qncg</a>
 
 For this assignment, we will be using OAuth 2.0 as a way to manage personalized profiles of a user and web socket as live communication between users. Both are essential for most social media application nowadays.
