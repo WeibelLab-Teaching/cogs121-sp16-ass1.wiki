@@ -55,7 +55,7 @@ Part 1.1 consists of preparation steps before dealing with main meat of this ass
     ```
 
 ## The Assignment (Part 1.2) - Passport.js
-Part 1.2 focuses on how to get started with Passport.js, specifically with Passport-Twitter. These tools will help you manage user authentication and Twitter OAuth for Node.js. Keep in mind that Passport.js provides authentication methods beyond Twitter (such as creating secure local login feature or other social media OAuth). To simplify the complexity for this part, we will only use Twitter component of Twitter. You may use other authentication methods for Part 2. You may use <a href="http://passportjs.org/docs/" target="_blank" class="_">passportjs docs<a/>, Piazza, and other online resources to solve your problem(s).
+Part 1.2 focuses on how to get started with Passport.js, specifically with Passport-Twitter. These tools will help you manage user authentication and Twitter OAuth for Node.js. Keep in mind that Passport.js provides authentication methods beyond Twitter (such as creating secure local login feature or other social media OAuth). To keep things simple for this practice, we will only use the Twitter component of Passport.js. You may use other authentication methods for Part 2. You may use <a href="http://passportjs.org/docs/" target="_blank" class="_">passportjs docs<a/>, Piazza, and other online resources to solve your problem(s).
 
 1. Set your Passport middleware in ``server.js``
     * The middleware code for Passport is shown below. Copy and paste them to appropriate place.
@@ -141,7 +141,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
     * If you see any errors, it is your responsibility to fix them.
 
 ## The Assignment (Part 1.3) - Socket.io
-Part 1.3 emphasizes on how to get started with Socket.io. This tool will help you handle live message delivery for more efficient communication mechanism(s) between users. Dealing with web sockets can be complication; hence, we will focus more heavily on application that is similar to a chat system. For Part 1, we will focus on public communication (so everyone can see what you say) to simplify complexity. You may implement private communication component (optional) for Part 2. You may also attempt to do cookie handling with socket.io (along with Passport.js) for Part 2 if you feel comfortable. You may use <a href="http://socket.io/docs/" target="_blank">socket.io docs</a>, Piazza, and other online resources to solve your problem(s).
+Part 1.3 will help you experiment with Socket.io. This tool allows you handle live message delivery (live communication between users). One very simple use case of this tool is a chat system. For part 1, we will implement a very basic chat system that is public (private is a bit more complicated, feel free to look into that on your own time ). You may use <a href="http://socket.io/docs/" target="_blank">socket.io docs</a>, Piazza, and other online resources to solve your problem(s).
 
 1. Read and understand: <a href="http://socket.io/get-started/chat/" target="_blank" class="_">socket.io chat docs</a>.
     * We recommend that you also try this tutorial out (preferably on separate project).
@@ -259,7 +259,9 @@ For usability heuristics criteria, following the heuristics is worth 1 point eac
 
 It is expected that each group member contributes to Part 2 fairly. The distribution of work should determined by group consensus and responsibility should be given that member's expertise (either technical or design).
 
-It is required that this application utilizes Passport.js and Socket.io to demonstrate proficiencies in these technologies. This will help us understand if you understood Part 1 of this assignment.
+It is required that your application utilizes Passport.js, this will help us understand if you understood Part 1 of this assignment.
+
+It is not required but highly recommended that your application utilizes Socket.io. As such, it will count as 1 point extra credit. 
 
 And YAY! Free points for turning-in Assignment 0 in time.
 
@@ -269,8 +271,9 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | The application is creative/innovative and improves the quality of communication between users | 2      |
 | The README proves that all group members contributed fairly to this project                    | 2      |
 | The application effectively utilizes Passport.js to handle user authentication                 | 2      |
-| The application effectively utilizes Socket.io to handle live communication                    | 2      |
+| The application has a clear theme and target audience                   | 2      |
 | **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
+| The application effectively utilizes Socket.io to handle live communication | 1 (extra credit) |
 
 ## Submission Guidelines:
 TBA
