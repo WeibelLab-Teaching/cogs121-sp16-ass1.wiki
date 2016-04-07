@@ -146,7 +146,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
 Part 1.3 will help you experiment with Socket.io. This tool allows you handle live message delivery (live communication between users). One very simple use case of this tool is a chat system. For part 1, we will implement a very basic chat system that is public (private is a bit more complicated, feel free to look into that on your own time ). You may use <a href="http://socket.io/docs/" target="_blank">socket.io docs</a>, Piazza, and other online resources to solve your problem(s).
 
 1. Read and understand: <a href="http://socket.io/get-started/chat/" target="_blank" class="_">socket.io chat docs</a>.
-    * We recommend that you also try this tutorial out (preferably on separate project).
+    * We recommend that you also try this tutorial out (preferably on a separate project).
     * If you do not understand how this tutorial works, please ask before moving on.
 
 2. Uncomment following code in ``server.js``:
