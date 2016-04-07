@@ -72,7 +72,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
     * Try to put Passport middleware code to elsewhere. What happens? (most likely an error or unexpected behavior)
 
 2. Set your Passport serialization in ``server.js``
-    * The serialization code for Passport is shown below. Copy and paste them to appropriate place.
+    * The serialization code for Passport is shown below. Copy and paste them to the appropriate place.
     ```
     passport.serializeUser(function(user, done) {
         done(null, user);
