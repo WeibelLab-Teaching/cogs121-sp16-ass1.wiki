@@ -67,7 +67,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
     ```
     * What is middleware?
         * Most of the middleware codes for this assignment are handled in the given boilerplate.
-        * Understanding middleware is beyond the purpose of this course, so do not worry if you do not fully understand.
+        * Understanding the middleware is beyond the purpose of this course, so do not worry if you do not fully understand.
         * To learn more about Express's middleware: <a href="http://expressjs.com/en/guide/using-middleware.html" target="_blank" class="_">read this guide on using express middleware</a>
     * Try to put Passport middleware code to elsewhere. What happens? (most likely an error or unexpected behavior)
 
