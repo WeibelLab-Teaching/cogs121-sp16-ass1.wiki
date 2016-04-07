@@ -281,7 +281,8 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | The application effectively utilizes Socket.io to handle live communication          | 1 (extra credit) |
 
 ## Submission Guidelines:
-The code/application that you are submitting is what you create in part 2 only, as that is the only portion that is graded. You will need to understand part 1 to be able to complete part 2, but you do not need to submit part 1.
+The code/application that you are submitting is what you create in part 2 only, as that is the only portion that is graded. You will need to understand part 1 to be able to complete part 2, but you do not need to submit part 1. Your team will also need to complete peer evaluation to complete the assignment. 
 
 Submission link TBA
+Peer evaluation process TBA
 <!--Please submit your assignment via this <a href="http://goo.gl/forms/OAjbF8fFD5" target="_blank">Google Form<a/>-->
