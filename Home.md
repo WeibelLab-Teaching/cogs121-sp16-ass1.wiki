@@ -6,7 +6,7 @@ The purpose of this assignment is to get familiar with basics of OAuth 2.0 using
 ## Note
 * This assignment is intended to be done in a group.
 * The assignment may feel overwhelming, so **please start early** and collaborate with your group!
-* The given boilerplate is broken (intentionally). It is your responsibility to fix them.
+* The given boilerplate is broken (intentionally). It is your responsibility to fix it.
 * We expect that you have completed assignment 0. Any resources you used for assignment 0 are fair game.
 * Only Part 2 will be graded. However, since Part 1 provides guidances to Part 2, it is important that you complete Part 1 as well.
 
