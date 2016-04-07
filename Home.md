@@ -207,12 +207,12 @@ Part 1.3 will help you experiment with Socket.io. This tool allows you handle li
     * The middleware code given in the boilerplate allows you to use ``socket.request.session.passport.user`` to access Passport's user information.
         * This will grab the currently authenticated user in a given "session"
         * If there are no authenticated user in that session, then this may throw an error.
-        * You may use try-catch technique to handle this error: <a href="http://www.w3schools.com/js/js_errors.asp" target="_blank">w3schools try catch resource<a/>.
+        * You may use try-catch techniques to handle this error: <a href="http://www.w3schools.com/js/js_errors.asp" target="_blank">w3schools try catch resource<a/>.
     * You may also find ``JSON.stringify(...)`` and/or ``JSON.parse(...)`` helpful.
         * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify" target="_blank">JSON stringify docs</a>
         * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse" target="_blank" class="_">JSON parse docs</a>
 
-8. Before you move on, make sure you don't encounter any errors when executing.
+8. Before you move on, make sure you don't encounter any errors when executing the code.
     * Again, this is bound to happen since given code is intentionally broken.
     * If you see any errors, it is your responsibility to fix them.
     * Tip: Check through all the files to see if there are any more "TODO" comments
