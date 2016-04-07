@@ -238,7 +238,7 @@ Now that you have gained technical skills essential for social media, it is your
     * Also: <a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" class="_">10 usability heuristics reference<a/>
     * This means, you should also implement codes for HTML, CSS, and Javascript as well.
     * Any violation of a heuristic may result deduction of your grade.
-    * On your README, please provide a sentence description for each Heuristic addressed in your application.
+    * On your README, please provide a sentence description for each heuristic addressed in your application.
 
 5. Document contribution of each group member
     * On your README, please provide brief documentation to show that each group member has contributed fair share of work for Assignment 1, Part 2.
