@@ -276,7 +276,7 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | The application has a clear theme and target audience                                          | 2      |
 | The application is creative/innovative                                                         | 2      |
 | All group members contributed fairly to this project (README and CATME)                        | 2      |
-| Peer review completed (CATME)                                                                  | 2      |
+| **INDIVIDUAL**: Peer review completed (CATME)                                                                  | 2      |
 | **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
 | The application effectively utilizes Passport.js to handle user authentication                 | 2      |
 | The application effectively utilizes Socket.io to handle live communication          | 1 (extra credit) |
