@@ -69,7 +69,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
         * Most of the middleware codes for this assignment are handled in the given boilerplate.
         * Understanding the middleware is beyond the purpose of this course, so do not worry if you do not fully understand.
         * To learn more about Express's middleware: <a href="http://expressjs.com/en/guide/using-middleware.html" target="_blank" class="_">read this guide on using express middleware</a>
-    * Try to put Passport middleware code to elsewhere. What happens? (most likely an error or unexpected behavior)
+    * Note that for middleware code, the order in which middleware is included is very important. For example, try placing the Passport middleware code in random spots throughout the file and running the server. What happens? (most likely an error or unexpected behavior)
 
 2. Set your Passport serialization in ``server.js``
     * The serialization code for Passport is shown below. Copy and paste them to the appropriate place.
@@ -222,8 +222,10 @@ Now that you have gained the technical skills essential for interacting with soc
 
 1. Pick a theme and/or a group of user audiences
     * Here are examples of a theme (your theme are not limited to these examples):
-        * a communication tool for academic researchers to share their research paper.
+        * a communication tool for academic researchers to share their research papers.
         * a communication tool to gather all accountants around the world and share their tips.
+        * an application for rock climbers to share experiences of and ratings for climbing routes
+        * an application for designers/developers to share and discover works in progress
 
 2. Create a way for your user audiences to communicate
     * Again, you are _not_ required to create a mechanism for private communication (either 1-to-1 or group).
