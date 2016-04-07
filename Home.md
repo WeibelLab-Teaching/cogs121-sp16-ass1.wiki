@@ -149,7 +149,7 @@ Part 1.3 will help you experiment with Socket.io. This tool allows you handle li
     * We recommend that you also try this tutorial out (preferably on a separate project).
     * If you do not understand how this tutorial works, please ask before moving on.
 
-2. Uncomment following code in ``server.js``:
+2. Uncomment the following code in ``server.js``:
     ```
     io.use(function(socket, next) {
         session_middleware(socket.request, {}, next);
@@ -157,10 +157,10 @@ Part 1.3 will help you experiment with Socket.io. This tool allows you handle li
     ```
 
 3. Create a socket "connection" on ``public/js/chatbox.js`` (client-side)
-    * Your solution for this step should be written in TODO section of ``public/js/chatbox.js`` file.
-    * Hint: start with ``var socket = io();`` which will create web socket on client-side.
-    * Grab the text from ``#user_input`` upon user submitting the form.
-    * Make sure the text in ``#user_input`` is cleared.
+    * Your solution for this step should be written in a TODO section of ``public/js/chatbox.js`` file.
+    * Hint: start with ``var socket = io();`` which will create a web socket on the client-side.
+    * Grab the text from ``#user_input`` upon the user submitting the form.
+    * Make sure that the text in ``#user_input`` is cleared.
 
 4. Create a socket "connection" on ``server.js`` (server-side)
     * Hint: start with ``io.on("connection", function(socket) { ... });`` which will handle receiving socket request from client.
@@ -180,7 +180,7 @@ Part 1.3 will help you experiment with Socket.io. This tool allows you handle li
         }
     });
     ```
-    * For ``server.js``, you may create socket for "newsfeed" with following skeleton code:
+    * For ``server.js``, you may create a socket for "newsfeed" with following skeleton code:
     ```
     socket.on("newsfeed", function(msg) {
         ...
@@ -202,10 +202,10 @@ Part 1.3 will help you experiment with Socket.io. This tool allows you handle li
     ```
     * Refer to Assignment 0 for creating a schema(s) in ``models.js``
 
-7. Create a following functionality in ``server.js``:
+7. Create the following functionality in ``server.js``:
     * Upon receiving request through "newsfeed" socket, create a new instance of NewsFeed model and save it to the database.
-    * The middleware code given in boilerplate allows you to use ``socket.request.session.passport.user`` to access Passport's user information.
-        * This will grab currently authenticated user in a given "session"
+    * The middleware code given in the boilerplate allows you to use ``socket.request.session.passport.user`` to access Passport's user information.
+        * This will grab the currently authenticated user in a given "session"
         * If there are no authenticated user in that session, then this may throw an error.
         * You may use try-catch technique to handle this error: <a href="http://www.w3schools.com/js/js_errors.asp" target="_blank">w3schools try catch resource<a/>.
     * You may also find ``JSON.stringify(...)`` and/or ``JSON.parse(...)`` helpful.
