@@ -287,4 +287,4 @@ The code/application that you are submitting is what you create in part 2 only, 
 Submission link TBA
 
 Submission details for CATME will be released during week 3
-<!--Please submit your assignment via this <a href="http://goo.gl/forms/OAjbF8fFD5" target="_blank">Google Form<a/>-->
+Please submit your assignment via this <a href="http://goo.gl/forms/E8080lsY6k" target="_blank">Google Form<a/>
