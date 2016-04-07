@@ -1,7 +1,7 @@
 # COGS 121 - Assignment 1
 *Due: Thursday 4/14, 12:00pm*
 
-The purpose of this assignment is to get familiar with basics of OAuth 2.0 using Passport.js (specifically Twitter), web socket using Socket.io, and integrate software tools to create a social media application. This assignment is divided into two parts: (1) technical lab for Passport.js and Socket.io, and (2) designing a social media application. By the end of this assignment, students comfortable at using Passport.js and Socket.io and design more powerful software with these tools. *This is a group-based assignment and you need to work on it within your assigned team (5 people)*.
+The purpose of this assignment is to get familiar with basics of OAuth 2.0 using Passport.js (specifically Twitter), web socket using Socket.io, and integrate software tools to create a social media application. This assignment is divided into two parts: (1) technical lab for Passport.js and Socket.io, and (2) designing a social media application. By the end of this assignment, students comfortable at using Passport.js and Socket.io and design more powerful software with these tools. *This is a group-based assignment and you need to work on it within your assigned team (4-5 people)*.
 
 ## Note
 * This assignment is intended to be done in a group.
@@ -275,7 +275,7 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | The application follows good usability heuristics with minimal to no violations (and this is documented in the README) | 10     |
 | The application has a clear theme and target audience                                          | 2      |
 | The application is creative/innovative                                                         | 2      |
-| The README proves that all group members contributed fairly to this project                    | 2      |
+| All group members contributed fairly to this project (README and CATME)                        | 2      |
 | **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
 | The application effectively utilizes Passport.js to handle user authentication                 | 2      |
 | The application effectively utilizes Socket.io to handle live communication          | 1 (extra credit) |
