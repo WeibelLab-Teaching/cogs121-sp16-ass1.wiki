@@ -273,15 +273,13 @@ And YAY! Free points for turning-in Assignment 0 in time.
 | Criteria                                                                                       | Points |
 |------------------------------------------------------------------------------------------------|--------|
 | **INDIVIDUAL**: Turned-in Assignment 0 in time                                                 | 2      |
-|
-| The application follows good usability heuristics with minimal to no violations (and this is documented in the README) | 8     
-| The application has a clear theme and target audience                                          | 2      |
+| The application follows good usability heuristics with minimal to no violations (README)       | 10     |     
+| The application has a clear theme and target audience                                          | 1      |
 | The application is creative/innovative                                                         | 2      |
 | The application effectively utilizes Passport.js to handle user authentication                 | 2      |
-| The application effectively utilizes Socket.io to handle live communication          | 1 (extra credit) |
-|
-| All group members contributed fairly to this project (README and CATME)                        | 2      |
-| **INDIVIDUAL**: Peer review completed (CATME)                                                                  | 2      |
+| The application effectively utilizes Socket.io to handle live communication                    | 1 (bonus) |
+| All group members contributed fairly to this project (README)                                  | 1      |
+| **INDIVIDUAL**: Peer review completed (CATME)                                                  | 2      |
 
 ## Submission Guidelines:
 The code/application that you are submitting is what you create in part 2 only, as that is the only portion that is graded. You will need to understand part 1 to be able to complete part 2, but you do not need to submit part 1. Your team will also need to complete peer evaluation to complete the assignment. 
