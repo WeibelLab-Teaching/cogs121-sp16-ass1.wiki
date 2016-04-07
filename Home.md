@@ -25,6 +25,8 @@ For this assignment, we will be using OAuth 2.0 as a way to manage personalized 
 ## The Assignment (Part 1.1) - Preparation
 Part 1 of Assignment 1 will be an exercise to help you create a simple social media application with specific tasks. In Part 2 (as mentioned above), you will be creating your own social media application using the skills you acquired in Part 1. Again, Part 1 will not be graded (explicitly), but is a crucial component to do Part 2. The expected result for Part 1 should work similarly to <a href="http://feeder121.herokuapp.com/" target="_blank" class="_">this example app</a>.
 
+Fork and Clone: Fork this repository and clone it to grab the boilerplate code for assignment 1 (you do not need to use your files from assignment 0)
+
 Part 1.1 consists of preparation steps before dealing with the main meat of this assignment. It is important that you understand how the following files work before starting Assignment 1: ``server.js``, ``views/layouts/layout.html``, ``views/index.html``, ``views/chat.html``, and ``public/js/chatbox.js``. You may use Piazza, and other online resources to solve your problem(s).
 
 1. Install the following Node.js dependencies: connect-mongo (1.1.0), cookie-parser (1.4.1), dotenv (2.0.0), express-session (1.13.0), method-override (2.3.5), passport (0.3.2), passport-twitter (1.0.4), socket.io (1.4.5)
