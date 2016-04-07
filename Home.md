@@ -278,4 +278,5 @@ And YAY! Free points for turning-in Assignment 0 in time.
 ## Submission Guidelines:
 The code/application that you are submitting is what you create in part 2 only, as that is the only portion that is graded. You will need to understand part 1 to be able to complete part 2, but you do not need to submit part 1.
 
-Please submit your assignment via this <a href="http://goo.gl/forms/OAjbF8fFD5" target="_blank">Google Form<a/>
+Submission link TBA
+<!--Please submit your assignment via this <a href="http://goo.gl/forms/OAjbF8fFD5" target="_blank">Google Form<a/>-->
