@@ -48,6 +48,8 @@ Part 1.1 consists of preparation steps before dealing with the main meat of this
     ```
     * Make sure ``dotenv`` is loaded in ``server.js``
     * Resource: <a href="https://www.npmjs.com/package/dotenv" target="_blank" class="_">npm dotenv site</a>
+    * Note that the SESSION_SECRET is static and will be the same for all applications
+
 
 4. Uncomment following code:
     ```
