@@ -218,7 +218,7 @@ Part 1.3 will help you experiment with Socket.io. This tool allows you handle li
     * Tip: Check through all the files to see if there are any more "TODO" comments
 
 ## The Assignment (Part 2) - Create your own social media app
-Now that you have gained technical skills essential for social media, it is your turn to make your own! In Part 2, you will pick a theme/user audience for your social media. Then, create a small-scale social media application that will improve social interaction for that user audience. Unless specified, there are no restrictions for creating your application. Keep in mind, this is a group assignment; everyone should collaborate and contribute to create a well-designed application.
+Now that you have gained the technical skills essential for interacting with social media, it is your turn to make your own! In Part 2, you will pick a theme/user audience for your social media. Then, create a small-scale social media application that will improve social interaction for that user audience. Unless specified, there are no restrictions for creating your application. Keep in mind, this is a group assignment; everyone should collaborate and contribute to create a well-designed application.
 
 1. Pick a theme and/or a group of user audiences
     * Here are examples of a theme (your theme are not limited to these examples):
