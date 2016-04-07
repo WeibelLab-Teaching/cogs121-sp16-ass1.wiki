@@ -16,7 +16,7 @@ The purpose of this assignment is to get familiar with basics of OAuth 2.0 using
 * Utilize Passport.js and Socket.io to create a social media application.
 
 ## Before Starting
-What is an OAuth 2.0? What is a web socket? Why do we need them? Before you jump into coding portion of this assignment, it is important to understand the high-level concepts of these technical terms. We have provided some resources as an introduction to both OAuth 2.0 and web socket.
+What is an OAuth 2.0? What is a web socket? Why do we need them? Before you jump into the coding portion of this assignment, it is important to understand the high-level concepts of these technical terms. We have provided some resources as an introduction to both OAuth 2.0 and web socket.
 * OAuth 2.0: <a href="https://www.youtube.com/watch?v=tFYrq3d54Dc" target="_blank">video</a>
 * Web Socket: <a href="https://www.youtube.com/watch?v=0zDuMjcH5y4" target="_blank">video</a> and <a href="https://www.youtube.com/watch?v=ciIUpb2qncg" target="_blank" class="_">video</a>
 
