@@ -96,7 +96,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
     });
     ```
 
-4. Write a code to check if user already exists within your application.
+4. Write a code to check if a user already exists within your application.
     * The documentation for Passport-Twitter may use ``findOrCreate()`` function from models (mongoose/MongoDB) to check if user exists or not (if not, then create the user).
     * For this assignment, we will be using ``findOne()`` function instead.
     * Resource: <a href="http://stackoverflow.com/questions/7033331/how-to-use-mongoose-findone" target="_blank" class="_">stackoverflow</a>
