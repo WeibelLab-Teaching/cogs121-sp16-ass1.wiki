@@ -243,7 +243,7 @@ Now that you have gained the technical skills essential for interacting with soc
     * On your README, please provide a sentence description for each heuristic addressed in your application.
 
 5. Document contribution of each group member
-    * On your README, please provide brief documentation to show that each group member has contributed fair share of work for Assignment 1, Part 2.
+    * On your README, please provide a brief documentation to show that each group member has contributed fair share of work for Assignment 1, Part 2.
 
 6. Push to GitHub and Deploy to Heroku
     * Create your own GitHub repository and Heroku application
