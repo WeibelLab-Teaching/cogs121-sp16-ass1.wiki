@@ -23,7 +23,7 @@ What is an OAuth 2.0? What is a web socket? Why do we need them? Before you jump
 For this assignment, we will be using OAuth 2.0 as a way to manage personalized profiles of a user and web socket as live communication between users. Both are essential for most social media application nowadays.
 
 ## The Assignment (Part 1.1) - Preparation
-Part 1 of Assignment 1 will be an exercise to help you create a simple social media application with specific tasks. In Part 2 (as mentioned above), you will be creating your own social media application using the skills you acquired in Part 1. Again, Part 1 will not be graded (explicitly), but is crucial components to do Part 2. The expected result for Part 1 should work similarly to <a href="http://feeder121.herokuapp.com/" target="_blank" class="_">this example app</a>.
+Part 1 of Assignment 1 will be an exercise to help you create a simple social media application with specific tasks. In Part 2 (as mentioned above), you will be creating your own social media application using the skills you acquired in Part 1. Again, Part 1 will not be graded (explicitly), but is a crucial component to do Part 2. The expected result for Part 1 should work similarly to <a href="http://feeder121.herokuapp.com/" target="_blank" class="_">this example app</a>.
 
 Part 1.1 consists of preparation steps before dealing with main meat of this assignment. It is important that you understand how following files work before starting Assignment 1: ``server.js``, ``views/layouts/layout.html``, ``views/index.html``, ``views/chat.html``, and ``public/js/chatbox.js``. You may use Piazza, and other online resources to solve your problem(s).
 
