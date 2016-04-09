@@ -143,6 +143,7 @@ Part 1.2 focuses on how to get started with Passport.js, specifically with Passp
 7. Before you move on, make sure you don't encounter any errors when executing.
     * Again, this is bound to happen since given code is intentionally broken.
     * If you see any errors, it is your responsibility to fix them.
+    * **NOTE**: For the functionality of "/chat" route, make sure that it redirects to "/" if user has not been authenticated.
 
 ## The Assignment (Part 1.3) - Socket.io
 Part 1.3 will help you experiment with Socket.io. This tool allows you handle live message delivery (live communication between users). One very simple use case of this tool is a chat system. For part 1, we will implement a very basic chat system that is public (private is a bit more complicated, feel free to look into that on your own time ). You may use <a href="http://socket.io/docs/" target="_blank">socket.io docs</a>, Piazza, and other online resources to solve your problem(s).
