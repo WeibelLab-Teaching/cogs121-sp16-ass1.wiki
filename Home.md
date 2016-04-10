@@ -9,6 +9,7 @@ The purpose of this assignment is to get familiar with basics of OAuth 2.0 using
 * The given boilerplate is broken (intentionally). It is your responsibility to fix it.
 * We expect that you have completed assignment 0. Any resources you used for assignment 0 are fair game.
 * Only Part 2 will be graded. However, since Part 1 provides guidances to Part 2, it is important that you complete Part 1 as well.
+* DO NOT PUSH OR SEND PULL REQUEST TO BOILERPLATE REPOSITORY
 
 ## Goal:
 * Utilize knowledge from assignment 0 for more complex tools.
@@ -42,6 +43,7 @@ Part 1.1 consists of preparation steps before dealing with the main meat of this
     * Create a file called ``.env`` at the root directory of your project.
     * Copy and paste the Consumer Key and Consumer Secret given to you by Twitter (from step 2).
     * This information is sensitive and **SHOULD NOT BE SHARED WITH ANYONE ELSE!**
+        * This means ``.env`` or any file that contains API Key and API Secret should not be in your Github repository.
     * Your ``.env`` file should look similar to following:
     ```
     TWITTER_CONSUMER_KEY=<your consumer key here in quotes>
