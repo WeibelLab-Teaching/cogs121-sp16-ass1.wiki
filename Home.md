@@ -222,6 +222,8 @@ Part 1.3 will help you experiment with Socket.io. This tool allows you handle li
     * If you see any errors, it is your responsibility to fix them.
     * Tip: Check through all the files to see if there are any more "TODO" comments
 
+**NOTE**: If you wish to push Part 1 to Heroku, please refer to step 6 of Part 2.
+
 ## The Assignment (Part 2) - Create your own social media app
 Now that you have gained the technical skills essential for interacting with social media, it is your turn to make your own! In Part 2, you will pick a theme/user audience for your social media. Then, create a small-scale social media application that will improve social interaction for that user audience. Unless specified, there are no restrictions for creating your application. Keep in mind, this is a group assignment; everyone should collaborate and contribute to create a well-designed application.
 
