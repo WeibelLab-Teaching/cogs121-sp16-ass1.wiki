@@ -1,5 +1,6 @@
 # COGS 121 - Assignment 1
 *Due: Monday 4/18, 11:59pm* 
+
 (1-point extra credit if turned in prior to Thursday 4/14, 12:00pm)
 
 The purpose of this assignment is to get familiar with basics of OAuth 2.0 using Passport.js (specifically Twitter), web socket using Socket.io, and integrate software tools to create a social media application. This assignment is divided into two parts: (1) technical lab for Passport.js and Socket.io, and (2) designing a social media application. By the end of this assignment, students comfortable at using Passport.js and Socket.io and design more powerful software with these tools. *This is a group-based assignment and you need to work on it within your assigned team (4-5 people)*.
